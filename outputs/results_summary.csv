@@ -1,0 +1,15 @@
+model_name,preprocessing_level,accuracy,precision,recall,f1_score
+SVM,Level 1,0.98,0.98,0.98,0.98
+SVM,Level 2,0.98,0.98,0.98,0.98
+SVM,Level 3,0.9834,0.9834,0.9834,0.9834
+LogReg,Level 1,0.9775,0.9776,0.9775,0.9775
+LogReg,Level 2,0.977,0.9772,0.977,0.9771
+LogReg,Level 3,0.98,0.98,0.98,0.98
+NaiveBayes,Level 1,0.9536,0.9562,0.9536,0.9538
+NaiveBayes,Level 2,0.9541,0.9566,0.9541,0.9543
+NaiveBayes,Level 3,0.9541,0.9568,0.9541,0.9543
+RandomForest,Level 1,0.9702,0.9702,0.9702,0.9701
+RandomForest,Level 2,0.9692,0.9693,0.9692,0.9692
+RandomForest,Level 3,0.9721,0.9722,0.9721,0.9721
+Voting,Level 3,0.9809,0.9811,0.9809,0.981
+Stacking,Level 3,0.9746,0.9746,0.9746,0.9746

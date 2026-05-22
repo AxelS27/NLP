@@ -1,0 +1,24 @@
+Best Model: SVM (Level 3)
+============================================================
+
+Accuracy:  0.9834
+Precision: 0.9834
+Recall:    0.9834
+F1-Score:  0.9834
+Train F1:  0.9999
+CV F1:     0.9821
+Train-Test Gap: +0.0165 (mild overfit (normal))
+
+Confusion Matrix:
+[[1186   18]
+ [  16  826]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+          NP       0.99      0.99      0.99      1204
+           P       0.98      0.98      0.98       842
+
+    accuracy                           0.98      2046
+   macro avg       0.98      0.98      0.98      2046
+weighted avg       0.98      0.98      0.98      2046

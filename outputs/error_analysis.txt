@@ -1,0 +1,377 @@
+=== SVM (Level 1) ===
+Confusion Matrix:
+[[1181, 23],
+ [18, 824]]
+
+False Positives (NP predicted as P): 23 samples
+False Negatives (P predicted as NP): 18 samples
+
+Sample False Positives (first 5):
+- "dipo selalu problem mulu dahh"
+- "6 54 bini gue"
+- "kepada gojek semoga surgamu cuma makan iklan mu sangat menganggu"
+- "modal minim banget kontennya"
+- "bareng bareng dilaporkan ke youtube aja yuk"
+
+Sample False Negatives (first 5):
+- "6 07 uhuuuyyy"
+- "65inch aja udah gede bener jir"
+- "tadi pagi kena duit β 𝐎 𝐖 𝕆 𝟩 𝟕 20k keturahan"
+- "semoga amal ibadahnya terima sisi tuhan"
+- "𝑴 𝑨 𝑵 𝑼 𝑻88 emang terkenal gak pernah nanggung kalau turunin petiirr"
+
+Analysis notes:
+- FP rate: 1.12%
+- FN rate: 0.88%
+
+
+=== SVM (Level 2) ===
+Confusion Matrix:
+[[1181, 23],
+ [18, 824]]
+
+False Positives (NP predicted as P): 23 samples
+False Negatives (P predicted as NP): 18 samples
+
+Sample False Positives (first 5):
+- "b sa bini gue"
+- "kepada gojek semoga surgamu cuma makan iklan mu sangat menganggu"
+- "modal minim banget kontennya"
+- "bareng bareng dilaporkan ke youtube aja yuk"
+- "editor kelasnya udah editor tv besar"
+
+Sample False Negatives (first 5):
+- "b ot uhuuuyyy"
+- "bsinch aja udah gede bener jir"
+- "tadi pagi kena duit β 𝐎 𝐖 𝕆 𝟩 𝟕 2ok keturahan"
+- "semoga amal ibadahnya terima sisi tuhan"
+- "𝑴 𝑨 𝑵 𝑼 𝑻88 emang terkenal gak pernah nanggung kalau turunin petiirr"
+
+Analysis notes:
+- FP rate: 1.12%
+- FN rate: 0.88%
+
+
+=== SVM (Level 3) ===
+Confusion Matrix:
+[[1186, 18],
+ [16, 826]]
+
+False Positives (NP predicted as P): 18 samples
+False Negatives (P predicted as NP): 16 samples
+
+Sample False Positives (first 5):
+- "kepada gojek semoga surgamu cuma makan iklan mu sangat menganggu"
+- "modal minim banget kontennya"
+- "bareng bareng dilaporkan ke youtube aja yuk"
+- "editor kelasnya udah editor tv besar"
+- "sepeda udah ga maen golf"
+
+Sample False Negatives (first 5):
+- "b ot uhuuyy"
+- "bsinch aja udah gede bener jir"
+- "tadi pagi kena duit O W O 7 7 2ok keturahan"
+- "MANUT88mimpi besar berani gagal bangkit lagi"
+- "semoga amal ibadahnya terima sisi tuhan"
+
+Analysis notes:
+- FP rate: 0.88%
+- FN rate: 0.78%
+
+
+=== LogReg (Level 1) ===
+Confusion Matrix:
+[[1175, 29],
+ [17, 825]]
+
+False Positives (NP predicted as P): 29 samples
+False Negatives (P predicted as NP): 17 samples
+
+Sample False Positives (first 5):
+- "dipo selalu problem mulu dahh"
+- "6 54 bini gue"
+- "kepada gojek semoga surgamu cuma makan iklan mu sangat menganggu"
+- "cara bikin timestamp begini gimana sih"
+- "modal minim banget kontennya"
+
+Sample False Negatives (first 5):
+- "6 07 uhuuuyyy"
+- "tadi pagi kena duit β 𝐎 𝐖 𝕆 𝟩 𝟕 20k keturahan"
+- "ꗥ𝙈𝘼𝙉𝙐𝙏88ꗥmimpi besar berani gagal bangkit lagi"
+- "semoga amal ibadahnya terima sisi tuhan"
+- "𝑴 𝑨 𝑵 𝑼 𝑻88 emang terkenal gak pernah nanggung kalau turunin petiirr"
+
+Analysis notes:
+- FP rate: 1.42%
+- FN rate: 0.83%
+
+
+=== LogReg (Level 2) ===
+Confusion Matrix:
+[[1174, 30],
+ [17, 825]]
+
+False Positives (NP predicted as P): 30 samples
+False Negatives (P predicted as NP): 17 samples
+
+Sample False Positives (first 5):
+- "dipo selalu problem mulu dahh"
+- "b sa bini gue"
+- "kepada gojek semoga surgamu cuma makan iklan mu sangat menganggu"
+- "cara bikin timestamp begini gimana sih"
+- "modal minim banget kontennya"
+
+Sample False Negatives (first 5):
+- "b ot uhuuuyyy"
+- "tadi pagi kena duit β 𝐎 𝐖 𝕆 𝟩 𝟕 2ok keturahan"
+- "ꗥ𝙈𝘼𝙉𝙐𝙏88ꗥmimpi besar berani gagal bangkit lagi"
+- "semoga amal ibadahnya terima sisi tuhan"
+- "𝑴 𝑨 𝑵 𝑼 𝑻88 emang terkenal gak pernah nanggung kalau turunin petiirr"
+
+Analysis notes:
+- FP rate: 1.47%
+- FN rate: 0.83%
+
+
+=== LogReg (Level 3) ===
+Confusion Matrix:
+[[1182, 22],
+ [19, 823]]
+
+False Positives (NP predicted as P): 22 samples
+False Negatives (P predicted as NP): 19 samples
+
+Sample False Positives (first 5):
+- "b sa bini gue"
+- "kepada gojek semoga surgamu cuma makan iklan mu sangat menganggu"
+- "modal minim banget kontennya"
+- "hasil jepretannya mantep gilaa"
+- "sepeda udah ga maen golf"
+
+Sample False Negatives (first 5):
+- "b ot uhuuyy"
+- "bsinch aja udah gede bener jir"
+- "tadi pagi kena duit O W O 7 7 2ok keturahan"
+- "MANUT88mimpi besar berani gagal bangkit lagi"
+- "semoga amal ibadahnya terima sisi tuhan"
+
+Analysis notes:
+- FP rate: 1.08%
+- FN rate: 0.93%
+
+
+=== NaiveBayes (Level 1) ===
+Confusion Matrix:
+[[1122, 82],
+ [13, 829]]
+
+False Positives (NP predicted as P): 82 samples
+False Negatives (P predicted as NP): 13 samples
+
+Sample False Positives (first 5):
+- "3 jam ngeyapping"
+- "paling ditunggutunggu"
+- "udah kalok gak faham diem aja"
+- "solid solid"
+- "dipo selalu problem mulu dahh"
+
+Sample False Negatives (first 5):
+- "ｐｕｌａｕｗｉｎ kok kayak ada di mana mana ya meresap banget"
+- "janganlah khawatir hal apa yang orang lain pikirkan yang amat berarti ialah apa yang kamu pikirkan hal dirimu sendiri mandalika77 mulanya gk percaya sih cocok di buktiin memanglah luar umum website ini gacirnya"
+- "wah baru denger tentang a l e x i s 1 7 langsung penasaran dong"
+- "ubur ubur ikan lele 𝑨𝑳𝑬𝑿𝑰𝑺17 nih lee"
+- "mau dong mandalika77"
+
+Analysis notes:
+- FP rate: 4.01%
+- FN rate: 0.64%
+
+
+=== NaiveBayes (Level 2) ===
+Confusion Matrix:
+[[1123, 81],
+ [13, 829]]
+
+False Positives (NP predicted as P): 81 samples
+False Negatives (P predicted as NP): 13 samples
+
+Sample False Positives (first 5):
+- "e jam ngeyapping"
+- "paling ditunggutunggu"
+- "udah kalok gak faham diem aja"
+- "solid solid"
+- "dipo selalu problem mulu dahh"
+
+Sample False Negatives (first 5):
+- "ｐｕｌａｕｗｉｎ kok kayak ada di mana mana ya meresap banget"
+- "janganlah khawatir hal apa yang orang lain pikirkan yang amat berarti ialah apa yang kamu pikirkan hal dirimu sendiriiii mandalikatt mulanya gk percaya sih cocok di buktiin memanglah luar umum website ini gacirnya"
+- "wah baru denger tentang a l e x i s i t langsung penasaran dong"
+- "ubur ubur ikan lele 𝑨𝑳𝑬𝑿𝑰𝑺it nih leei"
+- "mau dong mandalikatt"
+
+Analysis notes:
+- FP rate: 3.96%
+- FN rate: 0.64%
+
+
+=== NaiveBayes (Level 3) ===
+Confusion Matrix:
+[[1122, 82],
+ [12, 830]]
+
+False Positives (NP predicted as P): 82 samples
+False Negatives (P predicted as NP): 12 samples
+
+Sample False Positives (first 5):
+- "e jam ngeyapping"
+- "paling ditunggutunggu"
+- "udah kalok gak faham diem aja"
+- "solid solid"
+- "dipo selalu problem mulu dahh"
+
+Sample False Negatives (first 5):
+- "pulauwin kok kayak ada di mana mana ya meresap banget"
+- "janganlah khawatir hal apa yang orang lain pikirkan yang amat berarti ialah apa yang kamu pikirkan hal dirimu sendirii mandalikatt mulanya gk percaya sih cocok di buktiin memanglah luar umum website ini gacirnya"
+- "jadilah versi terbaik dari dirimu sendiriManut88mendoakanmu"
+- "wah baru denger tentang a l e x i s i t langsung penasaran dong"
+- "ubur ubur ikan lele ALEXISit nih leei"
+
+Analysis notes:
+- FP rate: 4.01%
+- FN rate: 0.59%
+
+
+=== RandomForest (Level 1) ===
+Confusion Matrix:
+[[1182, 22],
+ [39, 803]]
+
+False Positives (NP predicted as P): 22 samples
+False Negatives (P predicted as NP): 39 samples
+
+Sample False Positives (first 5):
+- "6 54 bini gue"
+- "itulah the power of cuan"
+- "modal minim banget kontennya"
+- "fufufafa is the best"
+- "sepeda udah ga maen golf"
+
+Sample False Negatives (first 5):
+- "𝓟𝓤𝓛𝓐𝓤𝓦𝓘𝓝 sih sebenernya segitunya nyebar"
+- "alexis belajar nggk web jelak"
+- "𝘿 o 𝘙 а 7 𝟩 menemukan peluang karyawan bos perusahaan"
+- "6 07 uhuuuyyy"
+- "meuni gacoor pisan iyeu ꗥ𝙈𝘼𝙉𝙐𝙏88ꗥ"
+
+Analysis notes:
+- FP rate: 1.08%
+- FN rate: 1.91%
+
+
+=== RandomForest (Level 2) ===
+Confusion Matrix:
+[[1182, 22],
+ [41, 801]]
+
+False Positives (NP predicted as P): 22 samples
+False Negatives (P predicted as NP): 41 samples
+
+Sample False Positives (first 5):
+- "b sa bini gue"
+- "itulah the power of cuan"
+- "modal minim banget kontennya"
+- "fufufafa is the best"
+- "sepeda udah ga maen golf"
+
+Sample False Negatives (first 5):
+- "𝓟𝓤𝓛𝓐𝓤𝓦𝓘𝓝 sih sebenernya segitunya nyebar"
+- "alexis belajar nggk web jelak"
+- "𝘿 o 𝘙 а t 𝟩 menemukan peluang karyawan bos perusahaan"
+- "b ot uhuuuyyy"
+- "meuni gacoor pisan iyeu ꗥ𝙈𝘼𝙉𝙐𝙏88ꗥ"
+
+Analysis notes:
+- FP rate: 1.08%
+- FN rate: 2.00%
+
+
+=== RandomForest (Level 3) ===
+Confusion Matrix:
+[[1184, 20],
+ [37, 805]]
+
+False Positives (NP predicted as P): 20 samples
+False Negatives (P predicted as NP): 37 samples
+
+Sample False Positives (first 5):
+- "b sa bini gue"
+- "itulah the power of cuan"
+- "modal minim banget kontennya"
+- "fufufafa is the best"
+- "sepeda udah ga maen golf"
+
+Sample False Negatives (first 5):
+- "alexis belajar nggk web jelak"
+- "D o R t 7 menemukan peluang karyawan bos perusahaan"
+- "b ot uhuuyy"
+- "gila PLUTO88 fyp"
+- "preet emang percaya"
+
+Analysis notes:
+- FP rate: 0.98%
+- FN rate: 1.81%
+
+
+=== Voting (Level 3) ===
+Confusion Matrix:
+[[1177, 27],
+ [12, 830]]
+
+False Positives (NP predicted as P): 27 samples
+False Negatives (P predicted as NP): 12 samples
+
+Sample False Positives (first 5):
+- "b sa bini gue"
+- "kepada gojek semoga surgamu cuma makan iklan mu sangat menganggu"
+- "modal minim banget kontennya"
+- "bareng bareng dilaporkan ke youtube aja yuk"
+- "editor kelasnya udah editor tv besar"
+
+Sample False Negatives (first 5):
+- "b ot uhuuyy"
+- "tadi pagi kena duit O W O 7 7 2ok keturahan"
+- "MANUT88mimpi besar berani gagal bangkit lagi"
+- "semoga amal ibadahnya terima sisi tuhan"
+- "wah baru denger tentang a l e x i s i t langsung penasaran dong"
+
+Analysis notes:
+- FP rate: 1.32%
+- FN rate: 0.59%
+
+
+=== Stacking (Level 3) ===
+Confusion Matrix:
+[[1176, 28],
+ [24, 818]]
+
+False Positives (NP predicted as P): 28 samples
+False Negatives (P predicted as NP): 24 samples
+
+Sample False Positives (first 5):
+- "b sa bini gue"
+- "kn tiap orng beda blog"
+- "itulah the power of cuan"
+- "the best skat mat deh ini menemani pagi hari yg produktif"
+- "cara bikin timestamp begini gimana sih"
+
+Sample False Negatives (first 5):
+- "D o R t 7 menemukan peluang karyawan bos perusahaan"
+- "b ot uhuuyy"
+- "gila PLUTO88 fyp"
+- "bsinch aja udah gede bener jir"
+- "tadi pagi kena duit O W O 7 7 2ok keturahan"
+
+Analysis notes:
+- FP rate: 1.37%
+- FN rate: 1.17%
+
